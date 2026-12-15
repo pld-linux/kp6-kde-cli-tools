@@ -7,7 +7,7 @@
 Summary:	Tools based on KDE Frameworks 5 to better interact with the system
 Name:		kp6-%{kpname}
 Version:	6.8.4
-Release:	3
+Release:	4
 License:	GPL v2+/LGPL v2.1+
 Group:		X11/Libraries
 Source0:	https://download.kde.org/stable/plasma/%{kdeplasmaver}/%{kpname}-%{version}.tar.xz
@@ -22,6 +22,7 @@ BuildRequires:	kf6-kdesu-devel
 BuildRequires:	kf6-ki18n-devel
 BuildRequires:	kf6-kiconthemes-devel
 BuildRequires:	kf6-kitemmodels-devel
+BuildRequires:	kf6-kparts-devel
 BuildRequires:	kf6-kpty-devel
 BuildRequires:	kf6-kwindowsystem-devel
 BuildRequires:	kp6-plasma-workspace-devel >= %{version}
