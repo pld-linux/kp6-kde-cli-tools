@@ -19,6 +19,7 @@ BuildRequires:	kf6-extra-cmake-modules >= 1.4.0
 BuildRequires:	kf6-kcmutils-devel
 BuildRequires:	kf6-kconfig-devel
 BuildRequires:	kf6-kdesu-devel
+BuildRequires:	kf6-kdoctools-devel
 BuildRequires:	kf6-ki18n-devel
 BuildRequires:	kf6-kiconthemes-devel
 BuildRequires:	kf6-kitemmodels-devel
@@ -105,7 +106,7 @@ rm -rf $RPM_BUILD_ROOT
 %lang(et) %{_mandir}/et/man1/kdesu.1*
 %lang(id) %{_mandir}/id/man1/kdesu.1*
 %lang(it) %{_mandir}/it/man1/kdesu.1*
-%lang(nb) %{_mandir}/nb/man1/kdesu.1*
+#%lang(nb) %{_mandir}/nb/man1/kdesu.1*
 %lang(nl) %{_mandir}/nl/man1/kdesu.1*
 %lang(pt) %{_mandir}/pt/man1/kdesu.1*
 %lang(pt_BR) %{_mandir}/pt_BR/man1/kdesu.1*
